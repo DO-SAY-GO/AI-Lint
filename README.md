@@ -1,5 +1,7 @@
 # AI Lint — Free Edition
 
+AI Lint gives coding agents a preflight checklist and engineering rules for developers and companies using AI to write code. The free edition is for personal use; the Company Bundle is $499 per legal entity. [Buy the Company Bundle](https://ai-lint.dosaygo.com/go/gh-ailint-readme?to=company).
+
 **Teach your AI agents the difference between code that "works" and code that "belongs."**
 
 AI Lint is doctrine for AI coding agents. It externalizes senior engineering judgment—so agents build code that fits the language, the framework, and your codebase.
