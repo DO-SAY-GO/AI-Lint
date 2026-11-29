@@ -4,6 +4,12 @@
 
 AI Lint is doctrine for AI coding agents. It externalizes senior engineering judgment—so agents build code that fits the language, the framework, and your codebase.
 
+This repository also includes a local [Freelang language pack](FREELANG.md),
+developed in the sibling Freelang checkout: 24 principles, 24 rejects, a
+review checklist and a source/evidence map informed by current applications
+and recent changes. Use it for `.flx` work; the base-edition description below
+describes the original JavaScript pack.
+
 AI models are great at syntax but terrible at taste. They invent unnecessary abstractions, hide complexity, and create technical debt that looks "correct" but rots quickly.
 
 AI Lint fixes this by injecting explicit architectural constraints into the agent's context.
@@ -81,7 +87,7 @@ Every paid download is a **self-contained ZIP** (including the full Base Module:
 
 **Bundle** ($79 Personal / $499 Company): Both packs (all 9 languages + 2 frameworks + exhibits) in one self-contained ZIP.
 
-→ [Get the full packs at ai-lint.dosaygo.com](https://ai-lint.dosaygo.com) ([Bundle](https://ai-lint.dosaygo.com/buy/bundle) · [App Pack](https://ai-lint.dosaygo.com/buy/apps) · [Systems Pack](https://ai-lint.dosaygo.com/buy/systems))
+→ [Get the full packs at ai-lint.dosaygo.com](https://ai-lint.dosaygo.com/?src=github-readme) ([Company Bundle $499](https://ai-lint.dosaygo.com/buy/bundle?license=company&src=github-readme) · [Personal Bundle $79](https://ai-lint.dosaygo.com/buy/bundle?src=github-readme) · [App Pack $49/$299](https://ai-lint.dosaygo.com/buy/apps?src=github-readme) · [Systems Pack $49/$299](https://ai-lint.dosaygo.com/buy/systems?src=github-readme))
 
 ---
 
@@ -100,7 +106,7 @@ You may NOT:
 - Use to train AI/ML models
 - Use in commercial consulting/education offerings
 
-For any company, commercial, or internal team use (plus full language and framework coverage), purchase a Personal Pack ($49/$79, 1 user) or Company License ($299/$499, single legal entity, unlimited internal users) at [ai-lint.dosaygo.com](https://ai-lint.dosaygo.com).
+For any company, commercial, or internal team use (plus full language and framework coverage), purchase a Personal Pack ($49/$79, 1 user) or Company License ($299/$499, single legal entity, unlimited internal users) at [ai-lint.dosaygo.com](https://ai-lint.dosaygo.com/?src=github-readme).
 
 ---
 
