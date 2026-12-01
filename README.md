@@ -20,6 +20,8 @@ The goal of AI Lint is to dramatically improve codebase quality, while reducing 
 
 ---
 
+[Explore working examples for Next.js, Python, and Go](https://github.com/DO-SAY-GO/ai-lint-examples).
+
 ## What's in the free edition
 
 | Component | Description |
