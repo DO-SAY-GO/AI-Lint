@@ -1,5 +1,7 @@
 # Wiring — Connect your AI agent to AI Lint
 
+The free edition is for personal and individual evaluation use; commercial or team use requires a paid license. [Company Bundle](https://ai-lint.dosaygo.com/go/gh-ailint-docs?to=company).
+
 This folder contains ready-to-paste instructions for AI coding agents.
 
 ## Pick the file that matches your setup
