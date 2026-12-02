@@ -6,11 +6,7 @@ AI Lint gives coding agents a preflight checklist and engineering rules for deve
 
 AI Lint is doctrine for AI coding agents. It externalizes senior engineering judgment—so agents build code that fits the language, the framework, and your codebase.
 
-This repository also includes a local [Freelang language pack](FREELANG.md),
-developed in the sibling Freelang checkout: 24 principles, 24 rejects, a
-review checklist and a source/evidence map informed by current applications
-and recent changes. Use it for `.flx` work; the base-edition description below
-describes the original JavaScript pack.
+Paid Personal packs cover apps, systems, or both for one user; Company licenses cover one legal entity. The free edition is for personal use by individuals only.
 
 AI models are great at syntax but terrible at taste. They invent unnecessary abstractions, hide complexity, and create technical debt that looks "correct" but rots quickly.
 
@@ -110,7 +106,7 @@ You may NOT:
 - Use to train AI/ML models
 - Use in commercial consulting/education offerings
 
-For any company, commercial, or internal team use (plus full language and framework coverage), purchase a Personal Pack ($49/$79, 1 user) or Company License ($299/$499, single legal entity, unlimited internal users) at [ai-lint.dosaygo.com](https://ai-lint.dosaygo.com/?src=github-readme).
+For commercial internal use and full language and framework coverage, purchase a Personal Pack ($49/$79, 1 user) or Company License ($299/$499, single legal entity, unlimited internal users) at [ai-lint.dosaygo.com](https://ai-lint.dosaygo.com/?src=github-readme).
 
 ---
 
